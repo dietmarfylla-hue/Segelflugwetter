@@ -1,0 +1,58 @@
+=== DWD SEGELFLUG-DATEN ===
+Gebiet: GAFOR-Gebiet 31 - Niederrheinisches Tiefland (122 m)
+Vorhersage: Vorhersage ausgegeben 30.11.2026 17:00 UTC (ICON-EU 2026-11-30 12 UTC)
+Gültig für: Vorhersagen für Montag, 30.11.2026
+
+--- Astronomische Angaben ---
+Sonnenaufgang: 07:15 UTC = 08:15 Lokalzeit
+Sonnenuntergang: 15:30 UTC = 16:30 Lokalzeit
+Mondphase: 6 Tage nach Vollmond
+
+--- Thermik-Gebietsangaben ---
+  Gebietsmittel: Beginn /, Ende --, PFD/Tag / km
+  Maximum im Gebiet: Beginn /, Ende --, PFD/Tag / km
+  Referenzstation: Beginn /, Ende --, PFD/Tag / km
+
+Thermik Gebietsmittel:
+Stunde(Lok) |  Arbeitshöhe [m AMSL] |  Mittl. Steigen [m/s] | PFD/1h [km]
+-------------------------------------------------------------------------
+      19:00 |                     - |                     - |           -
+      20:00 |                     - |                     - |           -
+      21:00 |                     - |                     - |           -
+      22:00 |                     - |                     - |           -
+      23:00 |                     - |                     - |           -
+      00:00 |                     - |                     - |           -
+
+Thermik Maximum im Gebiet:
+Stunde(Lok) |  Arbeitshöhe [m AMSL] |  Mittl. Steigen [m/s] | PFD/1h [km]
+-------------------------------------------------------------------------
+      19:00 |                     - |                     - |           -
+      20:00 |                     - |                     - |           -
+      21:00 |                     - |                     - |           -
+      22:00 |                     - |                     - |           -
+      23:00 |                     - |                     - |           -
+      00:00 |                     - |                     - |           -
+
+--- Referenzstation (stündliche Werte) ---
+Alle Windangaben in km/h. Windrichtung in Grad.
+
+Stunde(Lok) | Temp°C | Taupunkt°C | WindRi° | WindMittel | Böen | Wetter | BewTief/8 | BewMittel/8 | BewHoch/8 | Steigen m/s | ArbHöhe m
+--------------------------------------------------------------------------------------------------------------
+     19:00 |     4 |         3 |    160 |         13 |   28 |      - |         7 |           0 |         3 |           - |          -
+     20:00 |     3 |         3 |    150 |         15 |   30 |      - |         7 |           0 |         2 |           - |          -
+     21:00 |     3 |         2 |    160 |         13 |   30 |      - |         7 |           0 |         4 |           - |          -
+     22:00 |     3 |         2 |    160 |         13 |   28 |      - |         7 |           0 |         8 |           - |          -
+     23:00 |     2 |         2 |    160 |         13 |   30 |      - |         7 |           0 |         8 |           - |          -
+     00:00 |     2 |         2 |    160 |         13 |   28 |      - |         7 |           0 |         8 |           - |          -
+
+--- Höhenwinde Referenzstation (Grad/km/h) ---
+  Wind 1000 FT (305 m) AMSL [° km/h]:
+    19:00=190/30, 20:00=190/30, 21:00=180/30, 22:00=180/30, 23:00=180/20, 00:00=180/20
+  Wind 2000 FT (610 m) AMSL [° km/h]:
+    19:00=230/35, 20:00=230/35, 21:00=230/35, 22:00=240/30, 23:00=240/30, 00:00=230/30
+  Wind 3000 FT (914 m) AMSL [° km/h]:
+    19:00=240/30, 20:00=230/30, 21:00=230/30, 22:00=230/30, 23:00=230/30, 00:00=230/30
+  Wind 5000 FT (1524 m) AMSL [° km/h]:
+    19:00=230/30, 20:00=230/30, 21:00=230/30, 22:00=230/30, 23:00=230/30, 00:00=220/30
+
+=== ENDE DWD-DATEN ===
