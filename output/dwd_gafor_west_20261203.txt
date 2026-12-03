@@ -1,0 +1,115 @@
+=== DWD FLUGWETTERPROGNOSE BEREICH WEST ===
+Bereich: Flugwetterprognose für die Luftfahrt Bereich West
+Seitentitel: Wetter und Klima - Deutscher Wetterdienst   -  Flugwetterprognose für die Luftfahrt Bereich West
+
+--- GAFOR-Übersichtstabelle ---
+GAFOR Bereich RWZ Essen 03.12.2026
+
+Gebiet | Name                        | 06-08 UTC      | 08-10 UTC      | 10-12 UTC     
+---------------------------------------------------------------------------------------
+31     | Niederrheinisches Tiefland  | D1 ISOL RADZ   | M5 OCNL DZRA   | M5 ISOL DZRA  
+32     | Münsterland                 | X ISOL RADZ    | X ISOL DZRA    | X ISOL DZRA   
+33     | Ruhrgebiet und Ostwestfalen | M2 ISOL RADZ   | X ISOL DZRA    | X ISOL DZRA   
+34     | Niederrheinische Bucht      | O OCNL RADZ    | D3 OCNL DZRA   | M5 OCNL DZRA  
+35     | Bergisches Land             | M2 OCNL RADZ   | M2 OCNL DZRA   | X ISOL DZRA   
+36     | Sauerland                   | X OCNL RADZ    | X OCNL DZRA    | X ISOL DZRA   
+37     | Eifel                       | X OCNL RADZ    | X OCNL DZRA    | X OCNL DZRA   
+38     | Neuwieder Becken            | X OCNL RADZ    | X OCNL DZRA    | X OCNL DZRA   
+39     | Westerwald                  | X OCNL RADZ    | X OCNL DZRA    | X OCNL DZRA   
+
+Hinweis: Bedeutung der GAFOR-Kategorien (O/M/D/C/X) siehe offizielle DWD-GAFOR-Legende (gafor_legende.jpg auf der Quellseite).
+
+--- Flugwetterübersicht Bereich West (Volltext-Bulletin) ---
+
+883 
+FBEU40 EDZE 030600 
+Deutscher Wetterdienst 
+Flugwetterübersicht Bereich West 
+gültig vom 03.12.2026, 06.00 UTC bis 04.12.2026, 03.00 UTC 
+
+Vorhersagebereich: GAFOR-Gebiete 31 bis 39 
+
+Wetterlage und -entwicklung: 
+Ein schwach ausgeprägtes Frontensystem eines Tiefs bei Grönland zieht 
+über das Vorhersagegebiet nordostwärts. Dabei bestimmt relativ milde, 
+stabile und insbesondere in den unteren Schichten feuchte Luft das 
+Wetter im Vorhersagebereich. Nachfolgend nimmt ab dem Abend der 
+Hochdruckeinfluss von Westen her zu, feuchte Grundschicht bleibt 
+gebietsweise erhalten. 
+
+
+Wettergeschehen: 
+Im Flachland verbreitet BKN/OVC SC/AS/CI mit Untergrenzen 1200-2000 
+FT AMSL und Obergrenzen oberhalb FL245. Dabei gebietsweise meist 
+leichter Regen, nach Osten ausdehnend. Vom nördlichen Niederrhein ins 
+Münsterland und zunehmend im Ruhrgebiet BKN/OVC ST in 300 bis 1500 FT 
+AGL. Dabei Sprühregen möglich. Im Bergland verbreitet mit ST in 
+wenigen Hundert FT aufliegend. 
+
+Im Vormittagsverlauf gebietsweise Regen oder Sprühregen. Absinken der 
+Obergrenzen der hohen Bewölkung auf FL160-FL200, sonst wenig 
+geänderte Bewölkungsverhältnisse. 
+
+Am Nachmittag im Norden teils anhebende bis 1000-1500 FT AMSL 
+Untergrenzen, Obergrenzen bleiben unverändert. 
+
+Am späten Abend und in der Nacht zum Freitag zunehmend 
+niederschlagsfrei und vor allem im Südwesten gebietsweises Auflockern 
+der SC-Bewölkung sowie teils Ausschichtungen der Wolken. Teils im 
+Südbergland SCT/BKN ST zwischen 200 und 1000 FT AGL. Nach Norden zu 
+weiterhin meist BKN ST in 700 bis 1500 FT AGL. 
+
+Sichtweite: 
+Meist 5 bis 15 km, nur gebietsweise bis 20 km, bei Regen um 8 km, im 
+Sprühregen und Dunst 2 bis 5 km, unter Stratus 3 bis 8 km, bei 
+aufliegender Bewölkung unter 500 m. 
+
+Höhenwind und -temperatur: 
+GAFOR-Gebiete 31 - 34: 
+AMSL   |     09 UTC    |     21 UTC    | 
+ 500FT | 170/05KT  07C | 110/05KT  08C | 
+1000FT | 190/05KT  08C | 120/05KT  08C | 
+1500FT | 250/05KT  07C | 110/05KT  08C | 
+2000FT | 280/05KT  06C | 100/05KT  07C | 
+3000FT | 290/05KT  06C | 110/05KT  07C | 
+5000FT | 240/10KT  04C | 030/05KT  04C | 
+FL100  | 030/10KT M06C | 100/05KT M06C | 
+
+GAFOR-Gebiete 35 - 39: 
+AMSL   |     09 UTC    |     21 UTC    | 
+1000FT | 090/05KT  05C | 090/05KT  07C | 
+1500FT | 130/05KT  07C | 110/05KT  07C | 
+2000FT | 140/05KT  07C | 110/10KT  07C | 
+3000FT | 020/05KT  06C | 110/05KT  06C | 
+5000FT | 290/10KT  05C | 080/05KT  04C | 
+FL100  | 150/15KT M05C | 100/05KT M05C | 
+
+Turbulenz: 
+Bis Donnerstagvormittag im Süden zeit- und gebietsweise mäßig 
+zwischen FL080 und FL160. Sonst nicht signifikant 
+
+Vereisung: 
+Gebietsweise mäßig aus Südwesten/Westen zwischen FZLVL und FL180. 
+Örtlich stark bis FL140, am Abend abschwächend. 
+
+Nullgradgrenze: 
+Verbreitet FL070-080, ab dem Abend und in der Nacht zum Freitag um 
+FL070. 
+
+Inversionen: 
+Anfangs vor allem im Bergland Inversion vom Boden bis 4000 FT AMSL, 
+im Tagesverlauf abschwächend und in der Nacht zum Freitag erneut 
+bildend. 
+
+Zeiten in UTC: BDA  |  SA   |  SU   |  BDE 
+Düsseldorf    06.38 | 07.17 | 15.27 | 16.06 
+BDA/BDE = Anfang/Ende Bürgerliche Dämmerung 
+SA/SU   = Sonnenauf/untergang 
+
+Die nächste planmäßige Aktualisierung erfolgt um 11.00 UTC 
+
+Regionale Wetterberatungszentrale Essen/ld 
+
+
+
+=== ENDE DWD-DATEN ===

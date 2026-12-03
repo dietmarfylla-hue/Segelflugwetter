@@ -1,0 +1,202 @@
+=== WOLFSAAP WETTER 2 ===
+Zusätzliche Wetterdaten für die Segelflug-Wetteranalyse
+
+Standort: Düsseldorf-Wolfsaap
+Code: Dues-W
+Verein: SFG
+Angefragte Koordinaten: 51.266111 N, 6.853333 E
+API-Gitterkoordinaten: 51.261574 N, 6.853019 E
+Geländehöhe API: 108 m AMSL
+Datenabruf: 03.12.2026 05:56:20 Europe/Berlin
+Modell: DWD ICON Seamless
+Datenzugriff: Open-Meteo Forecast API
+Vorhersagezeitraum: 3 Tage
+Zeitauflösung: stündlich
+Zeitangaben: Lokalzeit Europe/Berlin
+Windgeschwindigkeit: km/h
+Windrichtung: Grad meteorologisch / Kompassrichtung
+Luftdruck: hPa MSL
+Regen und Schauer: mm
+Schneefall: cm
+
+--- Tagesübersicht ---
+
+Donnerstag, 03.12.2026: Wettercode 61 (Leichter Regen)
+Freitag, 04.12.2026: Wettercode 61 (Leichter Regen)
+Samstag, 05.12.2026: Wettercode 45 (Nebel)
+
+======================================================================
+DONNERSTAG, 03.12.2026
+======================================================================
+
+--- Tageszusammenfassung aus Stundenwerten ---
+
+Maximum Temperatur: 8.8 °C um 15:00
+Minimum Temperatur: 5.5 °C um 07:00
+Maximum Wind 10 m: 9.8 km/h um 06:00
+Maximum Böen 10 m: 18.4 km/h um 01:00
+Maximum Böendifferenz: 10.6 km/h um 01:00
+Maximum Wind 180 m: 24.6 km/h um 08:00
+Luftdruck MSL: 1031.8 bis 1037.9 hPa
+Regen Summe: 0.00 mm
+Schauer Summe: 0.00 mm
+Schneefall Summe: 0.00 cm
+
+--- Stündliche Wetterdaten ---
+
+Zeit  | Temp°C | Gef°C | Druck hPa | Wind10 Ri/kmh | Böen | Böen+ | Wind180 Ri/kmh | Regen | Schauer | Schnee | Wetter
+--------------------------------------------------------------------------------------------------------------------------------------------
+01:00 |    5.8 |   3.0 |     1032.1 | 167°SSO/8      |   18 |    11 | 203°SSW/17      |  0.00 |    0.00 |   0.00 | 61 Leichter Regen
+02:00 |    5.7 |   2.8 |     1032.7 | 163°SSO/9      |   17 |     8 | 198°SSW/18      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+03:00 |    5.6 |   2.9 |     1031.8 | 158°SSO/8      |   15 |     8 | 193°SSW/17      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+04:00 |    5.8 |   3.2 |     1032.4 | 171°S/7        |   14 |     6 | 190°S/17        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+05:00 |    5.8 |   3.1 |     1033.0 | 162°SSO/8      |   15 |     7 | 188°S/18        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+06:00 |    5.6 |   2.7 |     1033.5 | 163°SSO/10     |   18 |     8 | 188°S/19        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+07:00 |    5.5 |   2.9 |     1034.1 | 160°SSO/8      |   18 |     9 | 178°S/22        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+08:00 |    5.7 |   3.0 |     1034.4 | 147°SSO/9      |   15 |     7 | 169°S/25        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+09:00 |    5.9 |   3.7 |     1034.8 | 152°SSO/6      |   15 |     9 | 174°S/20        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+10:00 |    6.4 |   4.5 |     1035.3 | 153°SSO/5      |   11 |     6 | 167°SSO/17      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+11:00 |    7.1 |   5.1 |     1035.8 | 155°SSO/5      |   10 |     5 | 162°SSO/18      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+12:00 |    7.8 |   5.8 |     1035.9 | 152°SSO/6      |   12 |     6 | 165°SSO/16      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+13:00 |    8.3 |   6.9 |     1035.9 | 150°SSO/3      |   12 |     9 | 150°SSO/16      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+14:00 |    8.8 |   7.7 |     1035.9 | 90°O/1         |    5 |     5 | 134°SO/11       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+15:00 |    8.8 |   7.6 |     1036.1 | 360°N/3        |    4 |     2 | 80°O/4          |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+16:00 |    8.4 |   7.3 |     1036.6 | 309°NW/2       |    4 |     1 | 53°NO/8         |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+17:00 |    7.9 |   7.0 |     1036.9 | 117°OSO/1      |    4 |     3 | 61°ONO/8        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+18:00 |    7.5 |   6.4 |     1037.3 | 360°N/2        |    3 |     1 | 76°ONO/13       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+19:00 |    7.1 |   5.9 |     1037.5 | 51°NO/2        |    4 |     2 | 87°O/13         |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+20:00 |    6.8 |   5.5 |     1037.7 | 63°ONO/2       |    5 |     3 | 98°O/11         |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+21:00 |    6.9 |   5.4 |     1037.8 | 77°ONO/3       |    6 |     2 | 119°OSO/7       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+22:00 |    6.4 |   5.0 |     1037.8 | 144°SO/3       |    6 |     3 | 158°SSO/8       |  0.00 |    0.00 |   0.00 | 45 Nebel
+23:00 |    6.2 |   4.8 |     1037.9 | 130°SO/3       |    6 |     3 | 161°SSO/8       |  0.00 |    0.00 |   0.00 | 45 Nebel
+
+======================================================================
+FREITAG, 04.12.2026
+======================================================================
+
+--- Tageszusammenfassung aus Stundenwerten ---
+
+Maximum Temperatur: 8.5 °C um 13:00
+Minimum Temperatur: 5.7 °C um 05:00
+Maximum Wind 10 m: 3.5 km/h um 21:00
+Maximum Böen 10 m: 6.1 km/h um 00:00
+Maximum Böendifferenz: 3.6 km/h um 14:00
+Maximum Wind 180 m: 10.7 km/h um 21:00
+Luftdruck MSL: 1037.2 bis 1038.8 hPa
+Regen Summe: 0.00 mm
+Schauer Summe: 0.00 mm
+Schneefall Summe: 0.00 cm
+
+--- Stündliche Wetterdaten ---
+
+Zeit  | Temp°C | Gef°C | Druck hPa | Wind10 Ri/kmh | Böen | Böen+ | Wind180 Ri/kmh | Regen | Schauer | Schnee | Wetter
+--------------------------------------------------------------------------------------------------------------------------------------------
+00:00 |    6.2 |   4.7 |     1037.8 | 122°OSO/3      |    6 |     3 | 124°OSO/4       |  0.00 |    0.00 |   0.00 | 45 Nebel
+01:00 |    6.2 |   4.7 |     1037.7 | 144°SO/3       |    6 |     3 | 117°OSO/4       |  0.00 |    0.00 |   0.00 | 45 Nebel
+02:00 |    6.3 |   4.9 |     1037.6 | 124°OSO/3      |    6 |     3 | 130°SO/3        |  0.00 |    0.00 |   0.00 | 45 Nebel
+03:00 |    6.2 |   4.9 |     1037.7 | 53°NO/2        |    4 |     3 | 69°ONO/3        |  0.00 |    0.00 |   0.00 | 61 Leichter Regen
+04:00 |    5.9 |   4.6 |     1037.9 | 61°ONO/2       |    4 |     2 | 120°OSO/3       |  0.00 |    0.00 |   0.00 | 45 Nebel
+05:00 |    5.7 |   4.3 |     1037.9 | 88°O/2         |    4 |     2 | 143°SO/2        |  0.00 |    0.00 |   0.00 | 45 Nebel
+06:00 |    5.8 |   4.4 |     1037.8 | 102°OSO/3      |    5 |     2 | 131°SO/3        |  0.00 |    0.00 |   0.00 | 45 Nebel
+07:00 |    5.8 |   4.4 |     1038.0 | 124°OSO/3      |    5 |     2 | 142°SO/5        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+08:00 |    5.7 |   4.1 |     1038.2 | 111°OSO/3      |    5 |     2 | 152°SSO/9       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+09:00 |    5.7 |   4.1 |     1038.6 | 97°O/3         |    5 |     2 | 148°SSO/9       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+10:00 |    6.1 |   4.6 |     1038.8 | 99°O/2         |    4 |     2 | 141°SO/7        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+11:00 |    7.1 |   6.0 |     1038.8 | 117°OSO/1      |    4 |     3 | 127°SO/5        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+12:00 |    8.2 |   7.2 |     1038.5 | 180°S/0        |    2 |     2 | 80°O/4          |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+13:00 |    8.5 |   7.4 |     1038.1 | 346°NNW/1      |    3 |     2 | 76°ONO/3        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+14:00 |    8.5 |   7.3 |     1037.8 | 8°N/3          |    6 |     4 | 102°OSO/5       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+15:00 |    8.5 |   7.4 |     1037.6 | 7°N/3          |    5 |     2 | 74°ONO/5        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+16:00 |    8.2 |   7.1 |     1037.7 | 9°N/2          |    5 |     3 | 75°ONO/6        |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+17:00 |    7.7 |   6.5 |     1037.8 | 27°NNO/3       |    5 |     2 | 81°O/7          |  0.00 |    0.00 |   0.00 | 45 Nebel
+18:00 |    7.5 |   6.4 |     1037.8 | 50°NO/3        |    5 |     2 | 95°O/8          |  0.00 |    0.00 |   0.00 | 45 Nebel
+19:00 |    7.3 |   6.1 |     1037.6 | 69°ONO/3       |    5 |     2 | 131°SO/8        |  0.00 |    0.00 |   0.00 | 45 Nebel
+20:00 |    7.2 |   5.9 |     1037.5 | 96°O/3         |    5 |     2 | 127°SO/9        |  0.00 |    0.00 |   0.00 | 45 Nebel
+21:00 |    7.1 |   5.7 |     1037.4 | 66°ONO/4       |    6 |     2 | 140°SO/11       |  0.00 |    0.00 |   0.00 | 45 Nebel
+22:00 |    7.1 |   5.9 |     1037.2 | 124°OSO/3      |    5 |     3 | 149°SSO/9       |  0.00 |    0.00 |   0.00 | 45 Nebel
+23:00 |    6.9 |   5.7 |     1037.3 | 97°O/2         |    4 |     2 | 163°SSO/10      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+
+======================================================================
+SAMSTAG, 05.12.2026
+======================================================================
+
+--- Tageszusammenfassung aus Stundenwerten ---
+
+Maximum Temperatur: 6.7 °C um 00:00
+Minimum Temperatur: 0.5 °C um 22:00
+Maximum Wind 10 m: 5.1 km/h um 13:00
+Maximum Böen 10 m: 11.5 km/h um 13:00
+Maximum Böendifferenz: 6.7 km/h um 15:00
+Maximum Wind 180 m: 16.2 km/h um 11:00
+Luftdruck MSL: 1036.3 bis 1037.7 hPa
+Regen Summe: 0.00 mm
+Schauer Summe: 0.00 mm
+Schneefall Summe: 0.00 cm
+
+--- Stündliche Wetterdaten ---
+
+Zeit  | Temp°C | Gef°C | Druck hPa | Wind10 Ri/kmh | Böen | Böen+ | Wind180 Ri/kmh | Regen | Schauer | Schnee | Wetter
+--------------------------------------------------------------------------------------------------------------------------------------------
+00:00 |    6.7 |   5.4 |     1037.2 | 115°OSO/3      |    5 |     2 | 161°SSO/9       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+01:00 |    6.5 |   5.1 |     1037.0 | 100°O/3        |    4 |     2 | 162°SSO/10      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+02:00 |    6.2 |   4.8 |     1036.7 | 63°ONO/2       |    4 |     2 | 151°SSO/10      |  0.00 |    0.00 |   0.00 | 45 Nebel
+03:00 |    5.8 |   4.4 |     1036.5 | 63°ONO/2       |    4 |     2 | 141°SO/12       |  0.00 |    0.00 |   0.00 | 45 Nebel
+04:00 |    5.5 |   3.9 |     1036.4 | 56°ONO/3       |    5 |     2 | 129°SO/11       |  0.00 |    0.00 |   0.00 | 45 Nebel
+05:00 |    5.2 |   3.6 |     1036.3 | 90°O/3         |    6 |     3 | 135°SO/10       |  0.00 |    0.00 |   0.00 | 45 Nebel
+06:00 |    5.2 |   3.5 |     1036.5 | 96°O/3         |    6 |     3 | 149°SSO/10      |  0.00 |    0.00 |   0.00 | 45 Nebel
+07:00 |    4.9 |   3.0 |     1036.6 | 96°O/4         |    6 |     3 | 153°SSO/12      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+08:00 |    4.6 |   2.6 |     1036.7 | 90°O/3         |    6 |     3 | 153°SSO/13      |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+09:00 |    4.3 |   2.3 |     1037.1 | 96°O/4         |    7 |     3 | 146°SO/13       |  0.00 |    0.00 |   0.00 | 45 Nebel
+10:00 |    4.8 |   3.0 |     1037.1 | 111°OSO/3      |    7 |     4 | 146°SO/15       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+11:00 |    5.8 |   3.8 |     1037.2 | 128°SO/4       |    9 |     5 | 143°SO/16       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+12:00 |    6.2 |   4.1 |     1037.1 | 126°SO/5       |   11 |     6 | 137°SO/16       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+13:00 |    6.3 |   4.2 |     1036.7 | 129°SO/5       |   12 |     6 | 140°SO/14       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+14:00 |    6.1 |   3.9 |     1036.5 | 117°OSO/5      |   12 |     7 | 139°SO/11       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+15:00 |    5.8 |   3.6 |     1036.5 | 105°OSO/4      |   11 |     7 | 125°SO/10       |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+16:00 |    5.2 |   3.0 |     1036.6 | 110°OSO/4      |    9 |     5 | 99°O/9          |  0.00 |    0.00 |   0.00 | 3 Bedeckt
+17:00 |    4.1 |   2.0 |     1036.8 | 131°SO/3       |    8 |     5 | 95°O/9          |  0.00 |    0.00 |   0.00 | 2 Teilweise bewölkt
+18:00 |    2.9 |   0.7 |     1037.1 | 157°SSO/3      |    6 |     3 | 90°O/7          |  0.00 |    0.00 |   0.00 | 2 Teilweise bewölkt
+19:00 |    1.9 |  -0.4 |     1037.4 | 164°SSO/3      |    5 |     2 | 90°O/6          |  0.00 |    0.00 |   0.00 | 45 Nebel
+20:00 |    1.0 |  -1.3 |     1037.6 | 162°SSO/2      |    4 |     2 | 74°ONO/5        |  0.00 |    0.00 |   0.00 | 45 Nebel
+21:00 |    0.5 |  -1.9 |     1037.7 | 135°SO/3       |    4 |     2 | 56°ONO/5        |  0.00 |    0.00 |   0.00 | 45 Nebel
+22:00 |    0.5 |  -1.9 |     1037.7 | 129°SO/2       |    5 |     2 | 41°NO/7         |  0.00 |    0.00 |   0.00 | 45 Nebel
+23:00 |    0.5 |  -1.9 |     1037.7 | 135°SO/2       |    5 |     3 | 41°NO/7         |  0.00 |    0.00 |   0.00 | 45 Nebel
+
+======================================================================
+SONNTAG, 06.12.2026
+======================================================================
+
+--- Tageszusammenfassung aus Stundenwerten ---
+
+Maximum Temperatur: 0.4 °C um 00:00
+Minimum Temperatur: 0.4 °C um 00:00
+Maximum Wind 10 m: 1.6 km/h um 00:00
+Maximum Böen 10 m: 4.0 km/h um 00:00
+Maximum Böendifferenz: 2.4 km/h um 00:00
+Maximum Wind 180 m: 6.7 km/h um 00:00
+Luftdruck MSL: 1038.0 bis 1038.0 hPa
+Regen Summe: 0.00 mm
+Schauer Summe: 0.00 mm
+Schneefall Summe: 0.00 cm
+
+--- Stündliche Wetterdaten ---
+
+Zeit  | Temp°C | Gef°C | Druck hPa | Wind10 Ri/kmh | Böen | Böen+ | Wind180 Ri/kmh | Regen | Schauer | Schnee | Wetter
+--------------------------------------------------------------------------------------------------------------------------------------------
+00:00 |    0.4 |  -1.9 |     1038.0 | 117°OSO/2      |    4 |     2 | 54°NO/7         |  0.00 |    0.00 |   0.00 | 45 Nebel
+
+--- Erläuterungen ---
+
+Wind10 = Wind in 10 m über Grund.
+Böen = maximale Windböe in 10 m über Grund.
+Böen+ = Böengeschwindigkeit minus mittlere Windgeschwindigkeit in 10 m.
+Wind180 = Wind in 180 m über Grund.
+Ri = meteorologische Windrichtung; angegeben wird die Richtung, aus der der Wind kommt.
+Druck = auf Meereshöhe reduzierter Luftdruck (MSL).
+Regen = großräumiger Regen.
+Schauer = konvektiver Niederschlag.
+NV = Wert nicht verfügbar.
+
+Hinweis: Diese Daten sind Modellvorhersagen des DWD ICON-Systems über Open-Meteo und ersetzen keine amtlichen Flugwetterinformationen.
+
+=== ENDE WOLFSAAP WETTER 2 ===
